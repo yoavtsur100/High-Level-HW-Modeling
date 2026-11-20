@@ -9,7 +9,7 @@
 #define CLK_PERIOD 				2
 #define RST_DURATION 			2*CLK_PERIOD
 
-const char* list_file_path = "C:\\Users\\yoavt\\High-Level HW Modeling\\MyProjects\\LAB2\\output\\list.txt";
+const char* list_file_path = "C:\\Users\\yoavt\\High-Level HW Modeling\\MyProjects\\LAB2\\output\\list_v2.txt";
 uint32_t clk_cycle;
 
 int main() {
