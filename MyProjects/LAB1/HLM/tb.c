@@ -7,8 +7,8 @@
 #define TRUTHTABLE_LINES  32
 #define OPC_NUM  15
 
-const char* list_file_path = "C:\\Users\\yoavt\\High-Level HW Modeling\\MyProjects\\LAB1\\CLion\\output\\list_v5.txt";;
-const char* inst_file_path = "C:\\Users\\yoavt\\High-Level HW Modeling\\MyProjects\\LAB1\\CLion\\instructions_v5.txt";
+const char* list_file_path = "C:\\Users\\yoavt\\High-Level HW Modeling\\MyProjects\\LAB1\\output\\list_v5.txt";;
+const char* inst_file_path = "C:\\Users\\yoavt\\High-Level HW Modeling\\MyProjects\\LAB1\\instructions_v5.txt";
 
 int main() {
 
